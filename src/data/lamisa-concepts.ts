@@ -468,7 +468,7 @@ export const concepts: Record<string, MenuConcept> = {
     theme: "a christmas dinner built around pomegranate, from first bite to last",
     cuisine: "Lamisa dinner",
     date: "December 24, 2026",
-    heroImage: "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_1400,h_700,g_auto,q_auto,f_auto/v1796757730/IMG_5729_j1m8tq.heic",
+    heroImage: "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_1400,h_700,g_auto,q_auto,f_auto/v1796757710/IMG_5811_wyimih.heic",
     heroImageAlt: "Pomegranate concept hero image showcasing a Lamisa christmas dinner",
     items: [
       {

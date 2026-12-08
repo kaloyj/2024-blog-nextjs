@@ -86,6 +86,7 @@ export default function ConceptClient({ concept }: ConceptClientProps) {
                   initial={{ y: 30, opacity: 0 }}
                   animate={{ y: 0, opacity: 1 }}
                   transition={{ duration: 0.8, delay: 0.5 }}
+                  className="w-full max-w-2xl"
                 >
                   <div className="mb-4">
                     <span className="text-amber-400/90 text-lg font-bold tracking-widest drop-shadow-lg" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
@@ -93,11 +94,11 @@ export default function ConceptClient({ concept }: ConceptClientProps) {
                     </span>
                   </div>
                   
-                  <h1 className="text-6xl md:text-7xl font-black mb-4 text-transparent bg-clip-text bg-gradient-to-r from-amber-100 via-yellow-100 to-orange-100 tracking-tight drop-shadow-2xl" style={{ fontFamily: 'system-ui, -apple-system, sans-serif', letterSpacing: '-0.02em' }}>
+                  <h1 className="text-4xl sm:text-5xl md:text-7xl font-black mb-4 text-transparent bg-clip-text bg-gradient-to-r from-amber-100 via-yellow-100 to-orange-100 tracking-tight drop-shadow-2xl break-words" style={{ fontFamily: 'system-ui, -apple-system, sans-serif', letterSpacing: '-0.02em' }}>
                     {concept.title.toUpperCase()}
                   </h1>
                   
-                  <p className="text-xl md:text-2xl text-amber-100 mb-6 font-medium tracking-wider drop-shadow-lg max-w-2xl" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
+                  <p className="text-base sm:text-xl md:text-2xl text-amber-100 mb-6 font-medium tracking-wide md:tracking-wider drop-shadow-lg max-w-full text-balance" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
                     {concept.subtitle}
                   </p>
                   

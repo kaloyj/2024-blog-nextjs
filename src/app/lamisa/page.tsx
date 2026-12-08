@@ -77,7 +77,7 @@ export default function LamisaMenu() {
                           initial={{ y: 30, opacity: 0 }}
                           animate={{ y: 0, opacity: 1 }}
                           transition={{ duration: 0.6, delay: 0.2 }}
-                          className="max-w-3xl"
+                          className="w-full max-w-3xl"
                         >
                           {concept.date && (
                             <p className="text-amber-200/80 text-sm tracking-widest uppercase mb-4 drop-shadow-lg" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
@@ -86,12 +86,12 @@ export default function LamisaMenu() {
                           )}
                           
                           {/* Title */}
-                          <h3 className="text-5xl md:text-6xl font-black mb-4 text-transparent bg-clip-text bg-gradient-to-r from-amber-100 via-yellow-100 to-orange-100 tracking-tight drop-shadow-2xl" style={{ fontFamily: 'system-ui, -apple-system, sans-serif', letterSpacing: '-0.02em' }}>
+                          <h3 className="text-4xl sm:text-5xl md:text-6xl font-black mb-4 text-transparent bg-clip-text bg-gradient-to-r from-amber-100 via-yellow-100 to-orange-100 tracking-tight drop-shadow-2xl break-words" style={{ fontFamily: 'system-ui, -apple-system, sans-serif', letterSpacing: '-0.02em' }}>
                             {concept.title.toUpperCase()}
                           </h3>
                           
                           {/* Subtitle */}
-                          <p className="text-lg md:text-xl text-amber-100 mb-4 font-medium tracking-wider drop-shadow-lg" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
+                          <p className="text-base sm:text-lg md:text-xl text-amber-100 mb-4 font-medium tracking-wide md:tracking-wider drop-shadow-lg text-balance" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
                             {concept.subtitle}
                           </p>
                           
