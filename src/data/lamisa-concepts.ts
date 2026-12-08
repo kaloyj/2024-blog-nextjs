@@ -412,9 +412,19 @@ export const concepts: Record<string, MenuConcept> = {
     subtitle: "squash, from the first fritter to the last slice of cake",
     theme: "comfort classics rewritten with squash at every turn",
     cuisine: "Lamisa dinner",
-    date: "November 27, 2027",
+    date: "November 27, 2026",
     heroImage: "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_1400,h_700,g_auto,q_auto,f_auto/v1792951686/IMG_3922_tqgtqo.heic",
     heroImageAlt: "Squash concept hero image showcasing a Lamisa thanksgiving dinner",
+    galleryImages: [
+      "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_600,h_600,g_auto,q_auto,f_auto/v1796757703/IMG_5755_w8vi5e.heic",
+      "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_600,h_600,g_auto,q_auto,f_auto/v1796757742/IMG_5877_iehgqq.heic",
+      "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_600,h_600,g_auto,q_auto,f_auto/v1796757730/IMG_5729_j1m8tq.heic",
+      "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_600,h_600,g_auto,q_auto,f_auto/v1796757715/IMG_3362_2_x12ml3.heic",
+      "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_600,h_600,g_auto,q_auto,f_auto/v1796757710/IMG_5811_wyimih.heic",
+      "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_600,h_600,g_auto,q_auto,f_auto/v1796757709/IMG_5771_fdlec4.heic",
+      "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_600,h_600,g_auto,q_auto,f_auto/v1796757710/IMG_2057_myfns6.jpg",
+      "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_600,h_600,g_auto,q_auto,f_auto/v1796757714/IMG_5829_pc2ptp.heic"
+    ],
     items: [
       {
         name: "Okoy with Spiced Vinegar",
@@ -448,6 +458,51 @@ export const concepts: Record<string, MenuConcept> = {
         name: "Pumpkin Pecan Sheet Cake",
         description: "A soft pumpkin sheet cake studded with toasted pecans — warm spice, gentle sweetness, and the kind of dessert made for slicing and sharing at the end of the table",
         story: "Sheet cake is thanksgiving dessert without the fuss — one pan, many slices, everyone served. Pumpkin keeps it moist and seasonal, pecans bring the crunch, and the whole thing tastes like the season closing on a sweet note."
+      }
+    ]
+  },
+  "009": {
+    id: "009",
+    title: "Pomegranate",
+    subtitle: "pomegranate, the christmas centerpiece",
+    theme: "a christmas dinner built around pomegranate, from first bite to last",
+    cuisine: "Lamisa dinner",
+    date: "December 24, 2026",
+    heroImage: "https://res.cloudinary.com/dl4k6vvvc/image/upload/c_fill,w_1400,h_700,g_auto,q_auto,f_auto/v1796757730/IMG_5729_j1m8tq.heic",
+    heroImageAlt: "Pomegranate concept hero image showcasing a Lamisa christmas dinner",
+    items: [
+      {
+        name: "Hummus with Lamb and Pomegranate",
+        description: "Silky hummus topped with spiced lamb and jewel-bright pomegranate seeds — earthy, rich, and made for scooping with warm homemade bread",
+        story: "Hummus is the soft landing that opens a Middle Eastern table. Here, lamb brings warmth and depth, while pomegranate cuts through with sweet-tart brightness — the first signal that every course tonight belongs to the fruit."
+      },
+      {
+        name: "Homemade Bread",
+        description: "Warm homemade bread, made for tearing, dipping, and carrying every last bit of hummus and relish to the mouth"
+      },
+      {
+        name: "Whipped Feta Toastie with Rosemary and Pomegranate Relish",
+        description: "Golden toasties piled with whipped feta, fragrant rosemary, and a sharp-sweet pomegranate relish that pops against the creamy cheese",
+        story: "Whipped feta is richness you can spread — cool, salty, and lush. Rosemary perfume and pomegranate relish turn a simple toastie into something festive: creamy, herbal, and bright enough to keep the table leaning in for another bite."
+      },
+      {
+        name: "Pomegranate Tabbouleh",
+        description: "A bright tabbouleh studded with pomegranate seeds — herbs, lemon, and grain lifted by bursts of sweet-tart fruit in every forkful",
+        story: "Tabbouleh is usually all herb and acid — green, sharp, and refreshing. Pomegranate softens the edges without muting the brightness, turning a classic salad into the cool, jewel-toned counterpoint the richer plates need."
+      },
+      {
+        name: "Pomegranate Sumac Chicken",
+        description: "Roasted chicken finished with tangy sumac and pomegranate — fragrant, gently tart, and deeply savory, the kind of main that fills the room before it fills the plate",
+        story: "Sumac and pomegranate are natural partners — both sharp, both bright, both built to cut through roasted richness. This is the heart of the evening: chicken that tastes like celebration, with the fruit still carrying the table from first course to last."
+      },
+      {
+        name: "Butter Dill Rice",
+        description: "Buttery rice scented with dill — soft, fragrant, and the simple essential base for soaking up every spoonful of chicken juices"
+      },
+      {
+        name: "Pavlova with Pomegranate Compote",
+        description: "A crisp-chewy pavlova crowned with pomegranate compote — cloud-light meringue, soft cream, and jewel-bright fruit syrup pooling into every spoonful",
+        story: "Pavlova is dessert at its most celebratory — shatter, cream, and something sharp-sweet on top. Pomegranate compote is the natural closing note for a dinner that began and ended with the fruit: tart enough to wake the palate, pretty enough for christmas."
       }
     ]
   }
